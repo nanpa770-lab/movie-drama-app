@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>🎬 MovieDrama Collector v3.0</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- HLS.js CDN — 광고 없는 자체 플레이어 핵심 -->
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.7/dist/hls.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1>🎬 <span>MovieDrama</span> Collector <small>v3.0 청정</small></h1>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="영화·드라마 검색...">
+      <button id="search-btn">검색</button>
+    </div>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="movie">🎬 영화</button>
+      <button class="tab-btn" data-tab="tv">📺 드라마</button>
+    </div>
+    <div class="sub-tabs" id="sub-tabs"></div>
+  </header>
+
+  <main>
+    <div class="content-grid" id="content-grid"></div>
+    <div class="pagination">
+      <button id="prev-btn" disabled>◀ 이전</button>
+      <span id="page-info">1 / 1</span>
+      <button id="next-btn">다음 ▶</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Powered by TMDB API | 🚫 광고 없는 청정 플레이어</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
